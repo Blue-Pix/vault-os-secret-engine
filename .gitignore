@@ -1,0 +1,65 @@
+# Terraform files
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Terraform lock file (optional - some teams commit this)
+# .terraform.lock.hcl
+
+# Sensitive files
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+deployment-info.txt
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# SSH keys
+id_rsa
+id_rsa.pub
+*.ppk
+
+# Vault credentials and tokens
+.vault-token
+vault-token.txt
+vault-init.json
+vault-credentials.env
+vault-creds.json
+
+# Documentation build artifacts (if using)
+docs/_build/
+docs/.doctrees/
+
+# Made with Bob
